@@ -1,0 +1,77 @@
+.jersey-10-regular {
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bbh-bogle-regular {
+  font-family: "BBH Bogle", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.changa-one-regular {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.changa-one-regular-italic {
+  font-family: "Changa One", sans-serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+@font-face {
+    font-family: "Technology";
+    src: url("./fonts/Technology-Bold.ttf")
+}
+
+body{
+    background-color: #182042;
+    text-align: center;
+}
+
+#home_txt , #guest_txt {
+    font-family: "BBH Bogle" , sans-serif;
+    color: aliceblue;
+    font-size: 70px;
+    text-shadow: 8px 8px 10px black;
+}
+
+#score_card_h , #score_card_g{
+    width: 300px;
+    height: 200px;
+    background-color: black;
+    color: crimson;
+    font-size: 160px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Technology" , sans-serif;
+    border-radius: 25px;
+    margin: 0px auto;
+}
+
+#h1_btn , #h2_btn , #h3_btn , #a1_btn , #a2_btn , #a3_btn{
+    margin: 35px;
+    border-radius: 10px;
+    background-color: #182042;
+    font-family: "Technology";
+    font-weight: bold;
+    border: 4px white groove;
+    color: aliceblue;
+    font-size: 40px;
+}
+
+.sleeping {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.home_team , .guest_team {
+    margin: 0px 60px;
+}

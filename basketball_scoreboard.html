@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title> Basketball Score Billboard </title>
+        <link rel="stylesheet" href="scores.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&display=swap" rel="stylesheet">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <div class="sleeping">
+            <div class="home_team">
+                <h1 id="home_txt"> HOME </h1>
+                <h1 id="score_card_h"> 0 </h1>
+                <button id="h1_btn" onclick="adding_h1()"> +1 </button>
+                <button id="h2_btn" onclick="adding_h2()"> +2 </button>
+                <button id="h3_btn" onclick="adding_h3()"> +3 </button>
+            </div>
+
+            <div class="guest_team">
+                <h1 id="guest_txt"> GUEST </h1>
+                <h1 id="score_card_g"> 0 </h1>
+                <button id="a1_btn" onclick="adding_a1()"> +1 </button>
+                <button id="a2_btn" onclick="adding_a2()"> +2 </button>
+                <button id="a3_btn" onclick="adding_a3()"> +3 </button>
+
+                <script src="scores.js"> </script>
+            </div>
+        </div>
+    </body>
+</html>
